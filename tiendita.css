@@ -1,0 +1,20 @@
+.producto {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  gap: 30px; /* espacio para cada imagen o tarjeta */
+  margin-top: 20px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  text-align: center;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.card img {
+  width: 500px;
+  height: auto;  
+  object-fit:contain;
+  }

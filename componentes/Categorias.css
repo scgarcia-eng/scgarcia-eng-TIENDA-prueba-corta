@@ -1,0 +1,14 @@
+.categorías {
+  max-width: 00px;   
+  margin: auto;      
+  padding: 20px; 
+}     
+
+.categoriasp{
+  text-align: justify; 
+}
+.Categorias h2{
+  text-align: left; 
+  margin-bottom: 20px; 
+  font-family: 'Courier New', Courier, monospace
+  }

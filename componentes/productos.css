@@ -1,0 +1,31 @@
+.producto {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  gap: 20px; /* espacio entre tarjetas */
+  margin-top: 10px
+}
+
+.card {
+  background: #110000;
+  border-radius:20px;
+  overflow: auto;
+  text-align: center;
+}
+
+.card img { 
+  width: 200%;
+  height:auto; 
+  object-fit:contain;
+}
+
+.productos {
+  max-width: 1500px;   
+  margin: 0 auto;   
+  padding: 20px;      
+}
+
+.producto {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  gap: 20px; /* espacio entre las cards */
+}
